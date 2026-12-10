@@ -5,6 +5,9 @@
     {
       "AbsoluteMoniker": "D:0:0:{F18519A7-D73F-43AC-9F9C-D6A78FAEC473}|game\\game.vcxproj|D:\\project\\first_game_cpp\\game\\game\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F18519A7-D73F-43AC-9F9C-D6A78FAEC473}|game\\game.vcxproj|solutionrelative:game\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|first_game_cpp (D:\\project\\first_game_cpp){6F9C63A2-D1A7-4E48-8C91-DCCCAB1BCE3B}|D:\\project\\first_game_cpp\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +17,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\project\\first_game_cpp\\.gitignore",
+              "RelativeDocumentMoniker": "..\\.gitignore",
+              "ToolTip": "D:\\project\\first_game_cpp\\.gitignore",
+              "RelativeToolTip": "..\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-10T13:21:58.118Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
@@ -36,7 +53,7 @@
               "RelativeDocumentMoniker": "game\\game.cpp",
               "ToolTip": "D:\\project\\first_game_cpp\\game\\game\\game.cpp",
               "RelativeToolTip": "game\\game.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-09T22:02:13.268Z",
               "EditorCaption": "",
