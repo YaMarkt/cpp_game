@@ -14,22 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "game.cpp",
-              "DocumentMoniker": "D:\\project\\first_game_cpp\\game\\game\\game.cpp",
-              "RelativeDocumentMoniker": "game\\game.cpp",
-              "ToolTip": "D:\\project\\first_game_cpp\\game\\game\\game.cpp*",
-              "RelativeToolTip": "game\\game.cpp*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-09T22:02:13.268Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
@@ -41,6 +27,20 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "game.cpp",
+              "DocumentMoniker": "D:\\project\\first_game_cpp\\game\\game\\game.cpp",
+              "RelativeDocumentMoniker": "game\\game.cpp",
+              "ToolTip": "D:\\project\\first_game_cpp\\game\\game\\game.cpp",
+              "RelativeToolTip": "game\\game.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-09T22:02:13.268Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
             }
           ]
         }

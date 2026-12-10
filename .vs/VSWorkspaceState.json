@@ -1,6 +1,16 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\game",
+    "\\game\\.vs\\game.slnx",
+    "\\game\\.vs\\game.slnx\\FileContentIndex",
+    "\\game\\.vs\\game.slnx\\v18",
+    "\\Local settings (.vs)\\first_game_cpp",
+    "\\Local settings (.vs)\\first_game_cpp\\config",
+    "\\Local settings (.vs)\\first_game_cpp\\FileContentIndex",
+    "\\Local settings (.vs)\\first_game_cpp\\v17",
+    "\\Local settings (.vs)\\first_game_cpp\\v18"
   ],
+  "SelectedNode": "\\game\\game\\game.cpp",
   "PreviewInSolutionExplorer": false
 }
