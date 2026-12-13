@@ -33,9 +33,9 @@ int main()
 	const int COLUMS = 3;
 	for (int i = 0; i < ROWS; ++i)
 	{
-		for (int j = 0; j < COLUMS; ++i)
+		for (int j = 0; j < COLUMS; ++j)
 		{
-			cout << i << ", " << j << " ";
+			cout << i << "," << j << " ";
 		}
 		cout << endl;
 	}
