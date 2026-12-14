@@ -2,42 +2,29 @@
 //
 
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main()
 {
-	cout << "Counting forward:\n";
-	for (int i = 0; i < 10; ++i)
+	const int MAX_ITEMS = 10;
+	string inventory[MAX_ITEMS];
+	int numItems = 0;
+	inventory[numItems++] = "sword";
+	inventory[numItems++] = "armor";
+	inventory[numItems++] = "shield";
+	cout << "You Items: \n";
+	for (int i = 0; i < numItems; ++i)
 	{
-		cout << i << " ";
+		cout << "\t" << inventory[i] << "\n";
 	}
-	cout << "\n\nCoutning backwards";
-	for (int i = 10; i > 10; --i)
+	cout << "\nYou trade your sword for a battle axe. ";
+	inventory[0] = "battle axe";
+	cout << "\nYour items:\n";
+	for (int i = 0; i < numItems; ++i)
 	{
-		cout << i << " ";
+		cout << inventory[i] << "\n";
 	}
-	cout << "\n\nCounting by fives:\n";
-	for (int i = 0; i <= 50; i += 5)
-	{
-		cout << i << " ";
-	}
-	cout << "\n\nCounting with null statments:\n";
-	int count = 0;
-	for (; count < 10; )
-	{
-		cout << count << " ";
-		count++;
-	}
-	cout << "\n\nCounting with nested for loops:\n";
-	const int ROWS = 5;
-	const int COLUMS = 3;
-	for (int i = 0; i < ROWS; ++i)
-	{
-		for (int j = 0; j < COLUMS; ++j)
-		{
-			cout << i << "," << j << " ";
-		}
-		cout << endl;
-	}
+	
 	return 0;
 }
